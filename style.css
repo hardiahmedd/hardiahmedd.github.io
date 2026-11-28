@@ -33,6 +33,11 @@ a:hover { text-decoration: underline; }
 .profile .ic { width: 20px; height: 20px; vertical-align: middle; fill: var(--muted); }
 .profile a:hover .ic { fill: var(--accent); }
 .profile .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.profile .affil-logos { display: flex; justify-content: center; align-items: center; margin: 12px 0 0; }
+.profile .affil-logos a { display: flex; padding: 0 9px; }
+.profile .affil-logos a + a { border-left: 1px solid var(--rule); }
+.profile .affil-logos img { width: auto; height: 25px; max-width: none; aspect-ratio: auto; border-radius: 0; margin: 0; }
+.profile .affil-logos img[alt="NOVAFRICA"] { height: 19px; }
 
 main { min-width: 0; padding-top: 40px; }
 main h1 { font-size: 1.7rem; font-weight: 600; margin: -40px 0 18px; position: sticky; top: var(--head); z-index: 5;
