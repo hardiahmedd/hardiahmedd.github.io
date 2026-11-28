@@ -97,7 +97,7 @@ footer { border-top: 1px solid var(--rule); text-align: center; color: var(--mut
   .layout { grid-template-columns: 1fr; gap: 20px; padding: 20px 16px 32px; }
   .profile { text-align: center; position: static; padding-top: 0; }
   main { padding-top: 0; }
-  main h1 { margin: 0 0 18px; padding: 8px 0; line-height: 38px; }
+  main h1 { margin: 0 0 18px; padding: 8px 0; line-height: 38px; box-shadow: none; }
   .profile img { max-width: 120px; margin: 0 auto; border-radius: 50%; aspect-ratio: 1; object-fit: cover; }
   .profile h2 { margin-top: 10px; }
   .profile ul { gap: 18px; margin-top: 8px; }
