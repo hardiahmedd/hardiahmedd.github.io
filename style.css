@@ -1,7 +1,7 @@
 :root { --text:#222; --muted:#666; --accent:#1f4e79; --rule:#e3e3e3; --bg:#fff; --head: 63px; --h1: 93px; }
 * { box-sizing: border-box; }
 /* always reserve the scrollbar's width, so the layout doesn't shift between short and long pages */
-html { scrollbar-gutter: stable; }
+html { overscroll-behavior-y: none; scrollbar-gutter: stable; }
 body { margin: 0; background: var(--bg); color: var(--text);
        font: 17px/1.65 "Source Serif 4", Georgia, serif; }
 a { color: var(--accent); text-decoration: none; }
@@ -49,7 +49,8 @@ main h1:has(+ section)::after { display: none; }
 main h1::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 18px;
                  background: linear-gradient(var(--bg), rgba(255,255,255,0)); pointer-events: none; }
 main h2 { font-size: 1.3rem; font-weight: 600; margin: 40px 0 16px; padding: 6px 0; border-bottom: 1px solid var(--rule);
-          position: sticky; top: calc(var(--head) + var(--h1)); z-index: 4; background: var(--bg); }
+          position: sticky; top: calc(var(--head) + var(--h1)); z-index: 4; background: var(--bg);
+          box-shadow: 0 -12px 0 var(--bg); }
 main h2::after { content: ""; position: absolute; left: 0; right: 0; top: calc(100% + 1px); height: 18px;
                  background: linear-gradient(var(--bg), rgba(255,255,255,0)); pointer-events: none; }
 main h1 + section > h2 { margin-top: 0; }
