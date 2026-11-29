@@ -1,4 +1,10 @@
 :root { --text:#222; --muted:#666; --accent:#1f4e79; --rule:#e3e3e3; --bg:#fff; --head: 63px; --h1: 93px; }
+/* dark mode follows the device setting */
+:root { color-scheme: light dark; }
+@media (prefers-color-scheme: dark) {
+  :root { --text:#e4e4e4; --muted:#a3a8ad; --accent:#8bb9e6; --rule:#30353b; --bg:#16191d; }
+  .cv-page { box-shadow: none; }
+}
 * { box-sizing: border-box; }
 /* always reserve the scrollbar's width, so the layout doesn't shift between short and long pages */
 html { overscroll-behavior-y: none; scrollbar-gutter: stable; }
@@ -6,6 +12,7 @@ body { margin: 0; background: var(--bg); color: var(--text);
        font: 17px/1.65 "Source Serif 4", Georgia, serif; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
+picture { display: contents; }
 .sans { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; }
 
 /* top bar */
@@ -69,7 +76,7 @@ main h1 + section > h2 { margin-top: 0; }
 .cv-actions { margin: 0 0 18px; }
 .btn { display: inline-block; padding: 7px 14px; border: 1px solid var(--accent); border-radius: 4px; color: var(--accent);
        font-family: "Source Sans 3", sans-serif; }
-.btn:hover { background: var(--accent); color: #fff; text-decoration: none; }
+.btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
 .cv-page { position: relative; margin-bottom: 18px; border: 1px solid var(--rule); box-shadow: 0 1px 6px rgba(0,0,0,.08); }
 .cv-page canvas { display: block; }
 .cv-link { position: absolute; display: block; border-radius: 2px; }
