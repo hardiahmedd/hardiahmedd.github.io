@@ -1,3 +1,10 @@
+/* fonts hosted on this site: Newsreader (text) and Inter (labels), from Google Fonts, SIL Open Font License */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/inter-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/newsreader-italic-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/newsreader-italic-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/newsreader-normal-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/newsreader-normal-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 :root { --text:#222; --muted:#666; --accent:#1f4e79; --rule:#e3e3e3; --bg:#fff; --head: 63px; --h1: 93px; }
 /* dark mode follows the device setting */
 :root { color-scheme: light dark; }
@@ -9,27 +16,27 @@
 /* always reserve the scrollbar's width, so the layout doesn't shift between short and long pages */
 html { overscroll-behavior-y: none; scrollbar-gutter: stable; }
 body { margin: 0; background: var(--bg); color: var(--text);
-       font: 17px/1.65 "Source Serif 4", Georgia, serif; }
+       font: 17px/1.65 "Newsreader", Georgia, serif; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 picture { display: contents; }
-.sans { font-family: "Source Sans 3", "Helvetica Neue", Arial, sans-serif; }
+.sans { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; }
 
 /* top bar */
 .masthead { border-bottom: 1px solid var(--rule); position: sticky; top: 0; z-index: 10; background: var(--bg); }
 .masthead .inner { max-width: 1140px; margin: 0 auto; padding: 14px 16px; min-height: calc(var(--head) - 1px); box-sizing: border-box;
                    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-.site-name { font-family: "Source Sans 3", sans-serif; font-size: 1.3rem; font-weight: 600; color: var(--text); line-height: 34px; }
+.site-name { font-family: "Inter", sans-serif; font-size: 1.3rem; font-weight: 600; color: var(--text); line-height: 34px; }
 .site-name { display: flex; align-items: center; height: 34px; }
 .site-name img { display: block; height: 19px; width: auto; }
-.masthead nav a { font-family: "Source Sans 3", sans-serif; color: var(--muted); margin-left: 22px; }
+.masthead nav a { font-family: "Inter", sans-serif; color: var(--muted); margin-left: 22px; }
 .masthead nav a:first-child { margin-left: 0; }
 .masthead nav a[aria-current] { color: var(--text); font-weight: 600; border-bottom: 2px solid var(--accent); padding-bottom: 3px; }
 
 /* sidebar + content */
 .layout { max-width: 1140px; margin: 0 auto; padding: 0 16px 40px; display: grid;
           grid-template-columns: 240px 1fr; gap: 56px; align-items: start; }
-.profile { font-family: "Source Sans 3", sans-serif; font-size: .95rem; text-align: center; position: sticky; top: var(--head); padding-top: 40px; }
+.profile { font-family: "Inter", sans-serif; font-size: .95rem; text-align: center; position: sticky; top: var(--head); padding-top: 40px; }
 .profile img { width: 180px; max-width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; display: block; margin: 0 auto; }
 .profile h2 { font-size: 1.25rem; margin: 14px 0 1px; }
 .profile p { margin: 0; color: var(--muted); line-height: 1.4; }
@@ -60,28 +67,28 @@ main h1 + section > h2 { margin-top: 0; }
 .paper { margin-bottom: 26px; position: relative; z-index: 0; }
 .paper h3 { font-size: 1.05rem; margin: 0; }
 .paper .meta { color: var(--muted); margin: 2px 0 0; }
-.paper .tags { margin: 2px 0 0; font: .85rem "Source Sans 3", sans-serif; color: var(--muted); }
+.paper .tags { margin: 2px 0 0; font: .85rem "Inter", sans-serif; color: var(--muted); }
 .paper details { margin-top: 4px; }
-.paper summary { cursor: pointer; color: var(--accent); font-family: "Source Sans 3", sans-serif; font-size: .9rem; list-style: none; }
+.paper summary { cursor: pointer; color: var(--accent); font-family: "Inter", sans-serif; font-size: .9rem; list-style: none; }
 /* plain-text triangle instead of the browser's built-in marker (Safari draws that one above pinned headings) */
 .paper summary::-webkit-details-marker { display: none; }
 .paper summary::before { content: "\25B8"; display: inline-block; width: 1em; }
 .paper details[open] > summary::before { content: "\25BE"; }
 .paper details p { margin: 8px 0 0; font-size: .95rem; }
 
-.pdf-tag { font: 600 .68rem "Source Sans 3", sans-serif; letter-spacing: .04em; color: var(--muted);
+.pdf-tag { font: 600 .68rem "Inter", sans-serif; letter-spacing: .04em; color: var(--muted);
            border: 1px solid var(--rule); border-radius: 3px; padding: 1px 5px; margin-left: 6px; vertical-align: 2px; }
 
 /* cv page: PDF pages drawn by pdf.js */
 .cv-actions { margin: 0 0 18px; }
 .btn { display: inline-block; padding: 7px 14px; border: 1px solid var(--accent); border-radius: 4px; color: var(--accent);
-       font-family: "Source Sans 3", sans-serif; }
+       font-family: "Inter", sans-serif; }
 .btn:hover { background: var(--accent); color: var(--bg); text-decoration: none; }
 .cv-page { position: relative; margin-bottom: 18px; border: 1px solid var(--rule); box-shadow: 0 1px 6px rgba(0,0,0,.08); }
 .cv-page canvas { display: block; }
 .cv-link { position: absolute; display: block; border-radius: 2px; }
 .cv-link:hover { background: rgba(31,78,121,.12); }
-.cv-loading { color: var(--muted); font-family: "Source Sans 3", sans-serif; }
+.cv-loading { color: var(--muted); font-family: "Inter", sans-serif; }
 
 /* blog */
 .post { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: center; margin-bottom: 28px; }
@@ -90,7 +97,7 @@ main h1 + section > h2 { margin-top: 0; }
 .post p { margin: 2px 0 0; color: var(--muted); }
 
 footer { border-top: 1px solid var(--rule); text-align: center; color: var(--muted);
-         font: .85rem "Source Sans 3", sans-serif; padding: 20px 16px 32px; }
+         font: .85rem "Inter", sans-serif; padding: 20px 16px 32px; }
 
 @media (max-width: 760px) {
   :root { --head: 55px; --h1: 54px; }
