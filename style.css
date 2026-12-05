@@ -86,7 +86,7 @@ main h1 + section > h2 { margin-top: 0; }
 /* blog */
 .post { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: center; margin-bottom: 28px; }
 .post img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 4px; display: block; }
-.post h3 { margin: 0; font-size: 1.05rem; }
+.post h2 { margin: 0; padding: 0; font-size: 1.05rem; font-weight: 700; position: static; border: 0; background: none; box-shadow: none; }
 .post p { margin: 2px 0 0; color: var(--muted); }
 
 footer { border-top: 1px solid var(--rule); text-align: center; color: var(--muted);
